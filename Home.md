@@ -1,1 +1,1 @@
-Welcome to the Airbnb wiki!
+Welcome to the ScareBnb wiki!

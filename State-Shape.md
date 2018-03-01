@@ -16,11 +16,12 @@ beds: integer
 baths: integer  
 availability: [Date1, Date 2, Date3, Date4, Date5] // ARRAY?!  
 
-### Reservations
+### HomeReservationRequests
 id: integer  
 home_id: integer // foreign key to homes table  
 user_id: integer // foreign key to users table  
-dates: date  
+start_date: date
+end_date: date
 status: string  
 
 ### Amenables Join Table
